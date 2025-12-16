@@ -1,36 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soundboard</title>
     <link rel="stylesheet" href="style/style.css">
 </head>
+
 <body>
+    <canvas id="visualizerCanvas"></canvas>
+
     <h1>Soundboard</h1>
 
     <div id="soundboard">
-        <div class="pad red">Sound 1</div>
-        <div class="pad blue">Sound 2</div>
-        <div class="pad green">Sound 3</div>
-        <div class="pad yellow">Sound 4</div>
-        <div class="pad purple">Sound 5</div>
-        <div class="pad orange">Sound 6</div>
-        <div class="pad pink">Sound 7</div>
-        <div class="pad cyan">Sound 8</div>
-        <div class="pad lime">Sound 9</div>
-        <div class="pad gray">Sound 10</div>
+        <div class="pad red" data-sound="storm">Storm</div>
+        <div class="pad blue" data-sound="birds">Birds</div>
+        <div class="pad green" data-sound="cat">Cat</div>
+        <div class="pad yellow" data-sound="dog">Dog</div>
+        <div class="pad purple" data-sound="doorbell">Doorbell</div>
+        <div class="pad orange" data-sound="honk">Honk</div>
+        <div class="pad pink" data-sound="explosion">Explosion</div>
+        <div class="pad cyan" data-sound="magic">Magic</div>
+        <div class="pad lime" data-sound="scream">Scream</div>
+        <div class="pad gray" data-sound="gong">Gong</div>
     </div>
 
-    <script>
-       
-        const pads = document.querySelectorAll('.pad');
-        pads.forEach(pad => {
-            pad.addEventListener('click', () => {
-                pad.classList.add('active');
-                setTimeout(() => pad.classList.remove('active'), 200);
-            });
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
+
 </html>
